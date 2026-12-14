@@ -1,5 +1,5 @@
 # braft
-Basic Rust Application for Basic Tasks
+Basic Rust Application for Future Tasks
 
 This program allows for simple to-do list management with Rust. 
 
